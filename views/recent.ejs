@@ -1,0 +1,16 @@
+<%- include("partials/header") %>
+
+<div class="container">
+    <h1>Recent Payments</h1>
+
+    <% history.forEach(item => { %>
+
+        <div class="card">
+            <h3><%= item.shop %></h3>
+            <p>$<%= item.amount %></p>
+        </div>
+
+    <% }) %>
+</div>
+
+<%- include("partials/footer") %>

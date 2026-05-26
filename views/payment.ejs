@@ -1,0 +1,21 @@
+<%- include("partials/header") %>
+
+<div class="container">
+    <h1>Payment</h1>
+
+    <div class="payment-box">
+        <h2>Tap To Pay</h2>
+        <div class="nfc">📱</div>
+    </div>
+
+    <div class="payment-box">
+        <h2>Scan To Pay</h2>
+        <div class="qr">▣</div>
+    </div>
+
+    <select>
+        <% cards.forEach(card => { %>
+            <option><%= card.name %></option>
+        <% }) %>
+    </select>
+</div>

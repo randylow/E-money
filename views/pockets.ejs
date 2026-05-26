@@ -1,0 +1,25 @@
+<%- include("partials/header") %>
+
+<div class="container">
+    <h1>Pockets</h1>
+
+    <div class="card">
+        <h2>Personal</h2>
+    </div>
+
+    <div class="card">
+        <h2>Travel</h2>
+    </div>
+
+    <% cards.forEach(card => { %>
+
+        <div class="card">
+            <h3><%= card.name %></h3>
+
+            <button>Edit</button>
+            <button>Delete</button>
+            <button>⭐ Main</button>
+        </div>
+
+    <% }) %>
+</div>

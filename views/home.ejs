@@ -1,0 +1,18 @@
+<%- include("partials/header") %>
+
+<div class="container">
+    <h1>Balance</h1>
+
+    <% cards.forEach(card => { %>
+
+        <div class="card">
+            <h2><%= card.name %></h2>
+            <p>$<%= card.balance %></p>
+        </div>
+
+    <% }) %>
+
+    <button>Add Card +</button>
+</div>
+
+<%- include("partials/footer") %>
